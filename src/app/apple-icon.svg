@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Adria Etelbar">
+  <defs>
+    <linearGradient id="adria-bg" x1="24" y1="16" x2="156" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8a838"/>
+      <stop offset="1" stop-color="#c45c26"/>
+    </linearGradient>
+    <linearGradient id="adria-a" x1="56" y1="44" x2="124" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff8ef"/>
+      <stop offset="1" stop-color="#faf7f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="40" fill="url(#adria-bg)"/>
+  <path
+    d="M90 42 54 132h17.5l6.8-18h41.4l6.8 18H144L90 42Zm0 32.5 14 37.5h-28l14-37.5Z"
+    fill="url(#adria-a)"
+  />
+  <circle cx="140" cy="40" r="12" fill="#faf7f2" opacity="0.28"/>
+</svg>
